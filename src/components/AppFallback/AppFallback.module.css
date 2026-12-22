@@ -24,6 +24,20 @@
     animation: spin 2.4s infinite;
 }
 
+.error {
+    display: grid;
+    justify-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    color: #fff;
+    text-align: center;
+}
+
+.error button {
+    padding: 0.5rem 1rem;
+    font: inherit;
+}
+
 @keyframes spin {
     from {
         transform: rotateY(0deg);

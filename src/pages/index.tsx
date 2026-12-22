@@ -1,12 +1,12 @@
 import {NextPage} from "next";
 import dynamic from "next/dynamic";
-import {Preloader} from "@/components/Preloader/Preloader";
+import { AppFallback } from "@/components/AppFallback/AppFallback";
 
 const AdminApp = dynamic(
     () => import("@/components/AdminApp/AdminApp"),
     {
         ssr: false,
-        loading: () => <Preloader/>,
+        loading: AppFallback,
     }
 );
 
