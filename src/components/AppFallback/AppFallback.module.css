@@ -38,6 +38,10 @@
     font: inherit;
 }
 
+.error p {
+    margin: 0;
+}
+
 @keyframes spin {
     from {
         transform: rotateY(0deg);
