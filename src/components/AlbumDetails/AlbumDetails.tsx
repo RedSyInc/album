@@ -1,13 +1,13 @@
 import {
-    Show,
-    SimpleShowLayout,
-    TextField,
-    ReferenceManyField,
-    SingleFieldList,
     ImageField,
     ListButton,
-    TopToolbar,
     Pagination,
+    ReferenceManyField,
+    Show,
+    SimpleShowLayout,
+    SingleFieldList,
+    TextField,
+    TopToolbar,
 } from 'react-admin';
 
 const actions = (
@@ -16,16 +16,16 @@ const actions = (
     </TopToolbar>
 );
 
-export const Photos: React.FC = () => (
+export const AlbumDetails = () => (
     <Show actions={actions}>
         <SimpleShowLayout>
-            <TextField source="title"/>
+            <TextField source="title" />
             <ReferenceManyField
                 reference="photos"
                 target="albumId"
                 label="Photos"
                 perPage={10}
-                pagination={<Pagination/>}
+                pagination={<Pagination />}
             >
                 <SingleFieldList linkType={false}>
                     <ImageField
