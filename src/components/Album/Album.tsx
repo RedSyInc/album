@@ -2,6 +2,7 @@ import React, {useMemo} from "react";
 import {
     List,
     Datagrid,
+    ShowButton,
     TextField,
     TextInput,
 } from 'react-admin';
@@ -17,6 +18,7 @@ export const Album: React.FC = () => {
             <Datagrid rowClick="show" bulkActionButtons={false}>
                 <TextField source="userId"/>
                 <TextField source="title"/>
+                <ShowButton label="View album"/>
             </Datagrid>
         </List>
     )

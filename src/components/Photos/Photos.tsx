@@ -28,8 +28,10 @@ export const Photos: React.FC = () => (
                 pagination={<Pagination/>}
             >
                 <SingleFieldList linkType={false}>
-                    <ImageField source="thumbnailUrl"
-                                sx={{'& img': {maxWidth: 100}}}
+                    <ImageField
+                        source="thumbnailUrl"
+                        title="title"
+                        sx={{ '& img': { maxWidth: 100 } }}
                     />
                 </SingleFieldList>
             </ReferenceManyField>

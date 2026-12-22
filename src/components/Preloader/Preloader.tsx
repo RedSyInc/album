@@ -1,9 +1,8 @@
-import $ from './Preloader.module.css'
+import styles from './Preloader.module.css';
 
 export const Preloader = () => (
-    <div className={$.wrap}>
-        <div className={$.ldsCircle}>
-            <div></div>
-        </div>
+    <div className={styles.container} role="status">
+        <span className={styles.visuallyHidden}>Loading albums…</span>
+        <span className={styles.spinner} aria-hidden="true" />
     </div>
-)
+);
