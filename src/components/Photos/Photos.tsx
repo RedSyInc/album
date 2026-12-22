@@ -5,13 +5,19 @@ import {
     ReferenceManyField,
     SingleFieldList,
     ImageField,
+    ListButton,
     TopToolbar,
     Pagination,
 } from 'react-admin';
-import {BackButton} from "./components/BackButton/BackButton";
+
+const actions = (
+    <TopToolbar>
+        <ListButton label="Back" />
+    </TopToolbar>
+);
 
 export const Photos: React.FC = () => (
-    <Show actions={<TopToolbar><BackButton/></TopToolbar>}>
+    <Show actions={actions}>
         <SimpleShowLayout>
             <TextField source="title"/>
             <ReferenceManyField
